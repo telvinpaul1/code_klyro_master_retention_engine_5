@@ -1,0 +1,17 @@
+{
+    "model": "Random Forest",
+    "class_labels": [
+        "Non-Dropout",
+        "Dropout"
+    ],
+    "matrix": [
+        [
+            6007,
+            544
+        ],
+        [
+            1715,
+            2081
+        ]
+    ]
+}

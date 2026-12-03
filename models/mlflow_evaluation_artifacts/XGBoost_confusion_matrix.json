@@ -1,0 +1,17 @@
+{
+    "model": "XGBoost",
+    "class_labels": [
+        "Non-Dropout",
+        "Dropout"
+    ],
+    "matrix": [
+        [
+            6321,
+            230
+        ],
+        [
+            1825,
+            1971
+        ]
+    ]
+}

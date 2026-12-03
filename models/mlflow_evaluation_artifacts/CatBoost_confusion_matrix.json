@@ -1,0 +1,17 @@
+{
+    "model": "CatBoost",
+    "class_labels": [
+        "Non-Dropout",
+        "Dropout"
+    ],
+    "matrix": [
+        [
+            6145,
+            406
+        ],
+        [
+            1693,
+            2103
+        ]
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "model": "LightGBM",
+    "class_labels": [
+        "Non-Dropout",
+        "Dropout"
+    ],
+    "matrix": [
+        [
+            6126,
+            425
+        ],
+        [
+            1686,
+            2110
+        ]
+    ]
+}

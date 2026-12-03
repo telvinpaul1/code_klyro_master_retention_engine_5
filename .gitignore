@@ -13,3 +13,7 @@ data/processed/
 
 # Exclude temporary files
 *.tmp
+
+data/
+models/catboost_info/
+models/models/saved_models/random_forest_dropout_model.joblib
