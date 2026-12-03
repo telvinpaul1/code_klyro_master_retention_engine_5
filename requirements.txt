@@ -1,0 +1,7 @@
+
+streamlit
+joblib
+catboost
+scikit-learn
+pandas
+numpy
